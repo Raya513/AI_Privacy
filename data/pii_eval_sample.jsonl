@@ -1,0 +1,10 @@
+{"text":"John Smith works at Microsoft in Seattle","spans":[{"start":0,"end":10,"label":"PERSON"},{"start":20,"end":29,"label":"ORG"},{"start":33,"end":40,"label":"LOCATION"}]}
+{"text":"Contact me at jane.doe@email.com or call +1-555-0123","spans":[{"start":14,"end":32,"label":"EMAIL"},{"start":41,"end":53,"label":"PHONE"}]}
+{"text":"My credit card number is 4532-1234-5678-9010","spans":[{"start":25,"end":45,"label":"CREDIT_CARD"}]}
+{"text":"Patient SSN: 123-45-6789, DOB: 01/15/1980","spans":[{"start":13,"end":25,"label":"US_SSN"},{"start":32,"end":42,"label":"DATE"}]}
+{"text":"Visit our office at 123 Main Street, New York, NY 10001","spans":[{"start":20,"end":56,"label":"ADDRESS"}]}
+{"text":"Albert Einstein developed the theory of relativity in 1905","spans":[{"start":0,"end":15,"label":"PERSON"},{"start":55,"end":59,"label":"DATE"}]}
+{"text":"The patient lives at 742 Evergreen Terrace, Springfield","spans":[{"start":21,"end":56,"label":"ADDRESS"}]}
+{"text":"Email support@company.com for assistance with account #AC-98765","spans":[{"start":6,"end":25,"label":"EMAIL"},{"start":56,"end":65,"label":"ACCOUNTNUMBER"}]}
+{"text":"Dr. Sarah Johnson can be reached at (555) 123-4567","spans":[{"start":0,"end":18,"label":"PERSON"},{"start":36,"end":51,"label":"PHONE"}]}
+{"text":"The IP address 192.168.1.1 was blocked by firewall","spans":[{"start":15,"end":26,"label":"IP_ADDRESS"}]}
